@@ -1,3 +1,4 @@
 Install instructions
 
-> git init
+    mkdir SimpAnalysis
+    cd SimpAnalysis
