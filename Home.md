@@ -1,0 +1,3 @@
+Install instructions
+
+> git init
