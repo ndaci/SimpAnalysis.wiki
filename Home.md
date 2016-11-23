@@ -2,7 +2,7 @@ Install instructions
 
     # CMSSW area
     scram p -n CMSSW_8020_SIMP CMSSW_8_0_20
-    cd CMSSW_8_0_20/src
+    cd CMSSW_8020_SIMP/src
 
     # Analysis package
     mkdir SimpAnalysis
