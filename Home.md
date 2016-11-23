@@ -5,6 +5,9 @@ Install instructions
     cd CMSSW_8020_SIMP/src
     cmsenv
 
+    # Create ssh agent for git commands
+    eval "$(ssh-agent -s)";ssh-add ~/.ssh/id_rsa
+
     # Analysis package
     mkdir SimpAnalysis
     cd SimpAnalysis
